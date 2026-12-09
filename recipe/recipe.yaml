@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 1.8.13
+  version: "1.9.0"
 
 package:
   name: livekit-plugins-google
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/l/livekit-plugins-google/livekit_plugins_google-${{ version }}.tar.gz
-    sha256: 48473c8875fbd4ec29aa14a44d3a30b6bc948173cffe4f4608a579e46bd98965
+    sha256: 2de77eff18f084115bea44c6ee292665f38014db56a165f726bc84a5794eb76d
   - url: https://raw.githubusercontent.com/livekit/agents/refs/tags/livekit-agents%40${{ version }}/LICENSE
     sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
     file_name: LICENSE
@@ -29,9 +29,10 @@ requirements:
     - google-auth >=2,<3
     - google-cloud-speech >=2.36,<3
     - google-cloud-texttospeech >=2.32,<3
-    - livekit-agents >=1.8.13
+    - livekit-agents >=1.9.0
     - httpx2 >=2.12,<3
-    - google-genai >=1.55
+    - httpx >=0.24
+    - google-genai >=3.2
 tests:
   - python:
       python_version:
